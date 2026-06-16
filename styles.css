@@ -21,6 +21,7 @@
 
 html,
 body {
+  height: 100%;
   min-height: 100%;
   margin: 0;
   overflow: hidden;
@@ -52,8 +53,10 @@ button {
 .app-shell,
 .auth-view,
 .game-view {
+  height: 100dvh;
   min-height: 100dvh;
   width: 100%;
+  overflow: hidden;
 }
 
 .auth-view {
@@ -256,6 +259,7 @@ input:focus {
 
 .canvas-wrap {
   position: relative;
+  height: 100%;
   min-height: 0;
   overflow: hidden;
 }
